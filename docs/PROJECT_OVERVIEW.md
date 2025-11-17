@@ -8,11 +8,13 @@ Legal Document Analyzer is an AI-powered system that analyzes legal documents to
 
 ### Project Structure
 ```
-legal_document_analyzer/
+legal-document-analyzer-ai/
 ├── app/                          # Main application package
 │   ├── assets/                   # Static assets
 │   │   ├── legal_analyzer_logo.svg
-│   │   └── legal_icon.svg
+│   │   ├── legal_icon.svg
+│   │   ├── superwise_icon.svg
+│   │   └── superwise_logo.svg
 │   ├── components/               # Reusable UI components
 │   │   ├── __init__.py
 │   │   ├── header.py             # Header with logo and title
@@ -39,11 +41,13 @@ legal_document_analyzer/
 │   └── SUPERWISE_AGENT_SETUP_GUIDE.md # Superwise setup guide
 ├── logs/                         # Application logs
 ├── tests/                        # Test files
+│   ├── __init__.py
+│   ├── conftest.py               # Pytest configuration and fixtures
+│   └── test_main.py              # Main application tests
 ├── docker-compose.yml            # Docker configuration
 ├── Dockerfile                    # Docker image definition
 ├── requirements.txt              # Python dependencies
 ├── LICENSE                       # MIT License
-├── PROJECT_OVERVIEW.md           # Root project overview (legacy)
 └── README.md                     # Project documentation
 ```
 
@@ -158,7 +162,7 @@ legal_document_analyzer/
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd legal_document_analyzer
+   cd legal-document-analyzer-ai
    ```
 
 2. **Set up environment variables**:

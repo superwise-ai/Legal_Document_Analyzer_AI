@@ -46,7 +46,7 @@ For production environments, encryption and data security measures are **strongl
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd legal_document_analyzer
+   cd legal-document-analyzer-ai
    ```
 
 2. **Set up environment variables**:
@@ -143,7 +143,7 @@ For production environments, encryption and data security measures are **strongl
 ## 🏗️ Project Structure
 
 ```
-legal_document_analyzer/
+legal-document-analyzer-ai/
 ├── app/
 │   ├── components/              # Reusable UI components
 │   │   ├── header.py            # Application header
@@ -345,7 +345,7 @@ pytest tests/ --cov=app --cov-report=html
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🆘 Support
 
