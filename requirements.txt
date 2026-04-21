@@ -10,7 +10,7 @@ python-docx==1.1.0
 
 # HTTP and Environment
 requests==2.32.3
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 
 # Development Tools
 black==24.10.0
